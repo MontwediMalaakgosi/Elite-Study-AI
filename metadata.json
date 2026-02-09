@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "Elite Study AI",
+  "description": "Premium AI-powered study companion with multimodal question solving."
+}
